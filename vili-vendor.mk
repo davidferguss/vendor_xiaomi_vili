@@ -122,6 +122,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/vili/proprietary/vendor/etc/camera/xiaomi/thirdpartydualbokehyuvsnapshot.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/xiaomi/thirdpartydualbokehyuvsnapshot.json \
     vendor/xiaomi/vili/proprietary/vendor/etc/camera/xiaomi/thirdpartyjpegsnapshot.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/xiaomi/thirdpartyjpegsnapshot.json \
     vendor/xiaomi/vili/proprietary/vendor/etc/camera/xiaomi/thirdpartysnapshot.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/xiaomi/thirdpartysnapshot.json \
+    vendor/xiaomi/vili/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
     vendor/xiaomi/vili/proprietary/vendor/etc/init/init.vendor.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sensors.rc \
     vendor/xiaomi/vili/proprietary/vendor/etc/init/ipa_fws.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipa_fws.rc \
     vendor/xiaomi/vili/proprietary/vendor/etc/init/vendor.sensors.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.qti.rc \
@@ -399,6 +400,10 @@ PRODUCT_PACKAGES += \
     libresampler \
     libvideoNS \
     HDR10plus \
+    c2.dolby.client \
+    c2.dolby.hevc.dec \
+    c2.dolby.hevc.sec.dec \
+    c2.dolby.store \
     com.qti.eeprom.vili_ofilm_ov16a1q_bl24sa64_front_eeprom \
     com.qti.eeprom.vili_sunny_imx355_gt24p64e_ultra_eeprom \
     com.qti.eeprom.vili_sunny_s5k5e9yx04_p24c64f_macro_eeprom \
@@ -548,6 +553,7 @@ PRODUCT_PACKAGES += \
     fingerprint.fpc.default \
     fingerprint.goodix.default \
     libAF \
+    libDecoderProcessor \
     libFlickerDet \
     libI420colorconvert \
     libQnnHtpStub \
@@ -603,6 +609,8 @@ PRODUCT_PACKAGES += \
     libcom.xiaomi.pluginutils \
     libcup_preview \
     libcvface_api \
+    libdolbyottcameracontrol \
+    libeglcore \
     libfocus \
     libgf_ca \
     libgf_hal \
@@ -748,6 +756,7 @@ PRODUCT_PACKAGES += \
     liba2dpoffload_odm \
     libssrec_odm \
     batterysecret \
+    dolbycodec2 \
     init.qcom.sensors \
     sensors.qti \
     sscrpcd

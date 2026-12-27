@@ -399,6 +399,7 @@ PRODUCT_PACKAGES += \
     libqtigef \
     libresampler \
     libvideoNS \
+    libmisoundfx \
     HDR10plus \
     c2.dolby.client \
     c2.dolby.hevc.dec \
